@@ -1,0 +1,104 @@
+{
+    "id": "8aecd7d6-052a-48d7-b69f-7cff4d96095f",
+    "task_name": "default/titlecase-go",
+    "trial_name": "titlecase-go__fqdXyyH",
+    "trial_uri": "file:///C:/Users/PriyaKumari/Desktop/harbor-work/titlecase-go/jobs/2026-11-06__17-56-15/titlecase-go__fqdXyyH",
+    "task_id": {
+        "path": "."
+    },
+    "source": null,
+    "task_checksum": "8a0a691c8665bf6c53ac3bb7153425ff9a1bd7cd6149261a4444aa3f5c0e7b7a",
+    "config": {
+        "task": {
+            "path": ".",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "titlecase-go__fqdXyyH",
+        "trials_dir": "jobs\\2026-11-06__17-56-15",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "oracle",
+            "import_path": null,
+            "model_name": null,
+            "base_url": null,
+            "model_api_key_name": null,
+            "model_api_format": null,
+            "skip_model_parsing": false,
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "58e85b8d-c702-49d4-ab30-4c81b9e0fcc0",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "oracle",
+        "version": "1.0.0",
+        "model_info": null
+    },
+    "agent_result": null,
+    "verifier_result": null,
+    "verifier_environment_mode": "separate",
+    "exception_info": {
+        "exception_type": "RuntimeError",
+        "exception_message": "Docker compose command failed for environment titlecase-go. Command: docker compose --project-name titlecase-go__fqdxyyh__env --project-directory C:\\Users\\PriyaKumari\\Desktop\\harbor-work\\titlecase-go\\environment -f C:\\Users\\PriyaKumari\\AppData\\Local\\Temp\\tmpjb2k1m86\\titlecase-go__fqdXyyH__env-docker-compose-resources.json -f C:\\Users\\PriyaKumari\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\environments\\docker\\docker-compose-build.yaml -f C:\\Users\\PriyaKumari\\AppData\\Local\\Temp\\tmpv_ng0756\\docker-compose-environment.json -f C:\\Users\\PriyaKumari\\AppData\\Local\\Temp\\tmpooadg61s\\docker-compose-mounts.json build. Return code: 1. Stdout:  Image titlecase-go__fqdxyyh__env-main Building \n#1 [internal] load local bake definitions\n#1 reading from stdin 625B done\n#1 DONE 0.0s\n\n#2 [internal] load build definition from Dockerfile\n#2 transferring dockerfile: 228B done\n#2 DONE 0.1s\n\n#3 [internal] load metadata for docker.io/library/golang:1.23\n#3 ...\n\n#4 [auth] library/golang:pull token for registry-1.docker.io\n#4 DONE 0.0s\n\n#3 [internal] load metadata for docker.io/library/golang:1.23\n#3 DONE 2.5s\n\n#5 [internal] load .dockerignore\n#5 transferring context: 2B done\n#5 DONE 0.1s\n\n#6 [internal] load build context\n#6 DONE 0.0s\n\n#7 [1/4] FROM docker.io/library/golang:1.23@sha256:60deed95d3888cc5e4d9ff8a10c54e5edc008c6ae3fba6187be6fb592e19e8c0\n#7 resolve docker.io/library/golang:1.23@sha256:60deed95d3888cc5e4d9ff8a10c54e5edc008c6ae3fba6187be6fb592e19e8c0 0.0s done\n#7 DONE 0.0s\n\n#6 [internal] load build context\n#6 transferring context: 2B done\n#6 DONE 0.0s\n\n#8 [2/4] COPY python-titlecase /workspace/repo\n#8 ERROR: failed to calculate checksum of ref np3hea3r01t3mumwxjj22tfde::wzjfzs4ls14r9mtcbt4odi381: \"/python-titlecase\": not found\n------\n > [2/4] COPY python-titlecase /workspace/repo:\n------\nDockerfile:4\n\n--------------------\n\n   2 |     \n\n   3 |     # Build context is the parent of this task, so this is ../python-titlecase.\n\n   4 | >>> COPY python-titlecase /workspace/repo\n\n   5 |     RUN rm -rf /workspace/repo/.git\n\n   6 |     \n\n--------------------\n\nfailed to solve: failed to compute cache key: failed to calculate checksum of ref np3hea3r01t3mumwxjj22tfde::wzjfzs4ls14r9mtcbt4odi381: \"/python-titlecase\": not found\n\n. Stderr: None. ",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\PriyaKumari\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\trial\\trial.py\", line 606, in run\n    await self._prepare()\n  File \"C:\\Users\\PriyaKumari\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\trial\\trial.py\", line 645, in _prepare\n    await self._setup_agent_environment()\n  File \"C:\\Users\\PriyaKumari\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\trial\\trial.py\", line 1849, in _setup_agent_environment\n    await self._start_agent_environment()\n  File \"C:\\Users\\PriyaKumari\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\trial\\trial.py\", line 1855, in _start_agent_environment\n    await asyncio.wait_for(\n  File \"C:\\Users\\PriyaKumari\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\Lib\\asyncio\\tasks.py\", line 520, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"C:\\Users\\PriyaKumari\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\environments\\docker\\docker.py\", line 1065, in start\n    await self._run_docker_compose_command([\"build\"])\n  File \"C:\\Users\\PriyaKumari\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\environments\\docker\\docker.py\", line 765, in _run_docker_compose_command\n    raise RuntimeError(\nRuntimeError: Docker compose command failed for environment titlecase-go. Command: docker compose --project-name titlecase-go__fqdxyyh__env --project-directory C:\\Users\\PriyaKumari\\Desktop\\harbor-work\\titlecase-go\\environment -f C:\\Users\\PriyaKumari\\AppData\\Local\\Temp\\tmpjb2k1m86\\titlecase-go__fqdXyyH__env-docker-compose-resources.json -f C:\\Users\\PriyaKumari\\AppData\\Roaming\\uv\\tools\\harbor\\Lib\\site-packages\\harbor\\environments\\docker\\docker-compose-build.yaml -f C:\\Users\\PriyaKumari\\AppData\\Local\\Temp\\tmpv_ng0756\\docker-compose-environment.json -f C:\\Users\\PriyaKumari\\AppData\\Local\\Temp\\tmpooadg61s\\docker-compose-mounts.json build. Return code: 1. Stdout:  Image titlecase-go__fqdxyyh__env-main Building \n#1 [internal] load local bake definitions\n#1 reading from stdin 625B done\n#1 DONE 0.0s\n\n#2 [internal] load build definition from Dockerfile\n#2 transferring dockerfile: 228B done\n#2 DONE 0.1s\n\n#3 [internal] load metadata for docker.io/library/golang:1.23\n#3 ...\n\n#4 [auth] library/golang:pull token for registry-1.docker.io\n#4 DONE 0.0s\n\n#3 [internal] load metadata for docker.io/library/golang:1.23\n#3 DONE 2.5s\n\n#5 [internal] load .dockerignore\n#5 transferring context: 2B done\n#5 DONE 0.1s\n\n#6 [internal] load build context\n#6 DONE 0.0s\n\n#7 [1/4] FROM docker.io/library/golang:1.23@sha256:60deed95d3888cc5e4d9ff8a10c54e5edc008c6ae3fba6187be6fb592e19e8c0\n#7 resolve docker.io/library/golang:1.23@sha256:60deed95d3888cc5e4d9ff8a10c54e5edc008c6ae3fba6187be6fb592e19e8c0 0.0s done\n#7 DONE 0.0s\n\n#6 [internal] load build context\n#6 transferring context: 2B done\n#6 DONE 0.0s\n\n#8 [2/4] COPY python-titlecase /workspace/repo\n#8 ERROR: failed to calculate checksum of ref np3hea3r01t3mumwxjj22tfde::wzjfzs4ls14r9mtcbt4odi381: \"/python-titlecase\": not found\n------\n > [2/4] COPY python-titlecase /workspace/repo:\n------\nDockerfile:4\n\n--------------------\n\n   2 |     \n\n   3 |     # Build context is the parent of this task, so this is ../python-titlecase.\n\n   4 | >>> COPY python-titlecase /workspace/repo\n\n   5 |     RUN rm -rf /workspace/repo/.git\n\n   6 |     \n\n--------------------\n\nfailed to solve: failed to compute cache key: failed to calculate checksum of ref np3hea3r01t3mumwxjj22tfde::wzjfzs4ls14r9mtcbt4odi381: \"/python-titlecase\": not found\n\n. Stderr: None. \n",
+        "occurred_at": "2026-11-06T12:26:41.213333Z"
+    },
+    "started_at": "2026-11-06T12:26:24.634744Z",
+    "finished_at": "2026-11-06T12:26:47.637812Z",
+    "environment_setup": {
+        "started_at": "2026-11-06T12:26:27.814368Z",
+        "finished_at": "2026-11-06T12:26:41.213333Z"
+    },
+    "agent_setup": null,
+    "agent_execution": null,
+    "verifier": null,
+    "step_results": null
+}
